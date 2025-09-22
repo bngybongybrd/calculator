@@ -1,0 +1,41 @@
+.unselectable {
+  user-select: none;   /* Prevent text selection */
+}
+
+.calc, .display, .btn {
+    border: 1px solid black;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.display {
+    display: flex;
+    justify-content: flex-end;  /* horizontal alignment: right */
+    align-items: flex-end;      /* vertical alignment: bottom */
+    padding: 18px;
+    height: 120px;
+}
+
+.calc {
+    display: inline-block;
+
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.btn {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    height: 25px;
+    width: 25px;
+    padding: 18px;
+}
