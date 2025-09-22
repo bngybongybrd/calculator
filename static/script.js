@@ -34,7 +34,9 @@ function operate(op, n1, n2) {
 const display = document.querySelector(".display")
 const btns = document.querySelectorAll(".btn")
 
+
 let n1, op, n2
+
 
 btns.forEach(btn => {
     btn.addEventListener("click", (e) => {
